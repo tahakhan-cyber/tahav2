@@ -8,7 +8,7 @@ module.exports = {
     name: "help",
     aliases: ["menu", "commands"],
     version: "2.0.0",
-    author: "NirZon",
+    author: "TAHA KHAN",
     shortDescription: "Show all commands smartly",
     longDescription: "Show all commands in stylish UI",
     category: "system",
@@ -152,10 +152,10 @@ module.exports = {
 ┃ ✦ 🔒 = Admin Only
 ┃ ✦ 🌐 = Everyone
 ┃ ✦ Use: ${prefix}help [command]
-┃ ✦ Owner: 𝗡𝗜𝗥𝗭𝗢𝗡
+┃ ✦ Owner: TAHA KHAN
 ╰━━━━━━━━━━━━━━━━━━━━━━╯
 
-✦ ━━━━━ 𝗡𝗜𝗥𝗭𝗢𝗡 𝗕𝗢𝗧 ━━━━━ ✦`;
+✦ ━━━━━ TAHA BOT ━━━━━ ✦`;
 
     // Random GIF
     const gifURLs = [
