@@ -76,11 +76,11 @@ module.exports = {
         "🤖 𝐁𝐨𝐭 𝐒𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥𝐥𝐲 𝐀𝐝𝐝𝐞𝐝!\n\n" +
         "👋 Hello everyone!\n" +
         "🏡 Group: {threadName}\n" +
-        "👑 Owner: NirZon\n" +
+        "👑 Owner: TAHA-BABU\n" +
         "⚙️ Bot Prefix: {prefix}\n\n" +
         "✨ Thanks for adding me!\n" +
         "Type {prefix}help to see my commands.\n\n" +
-        "💜 Powered By NirZon"
+        "💜 Powered By taha Babu"
     }
   },
 
@@ -491,7 +491,7 @@ async function createWelcomeCard({
   footerGrad.addColorStop(0.55, "#d8b4fe");
   footerGrad.addColorStop(1, C.pink);
   ctx.fillStyle = footerGrad;
-  ctx.fillText("Powered By NirZon", x + rightW / 2, 755);
+  ctx.fillText("Powered By TAHA KHAN", x + rightW / 2, 755);
 
   ctx.textAlign = "right";
   ctx.font = `italic 25px ${SCRIPT}`;
