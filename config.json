@@ -12,7 +12,7 @@
   "antiInbox": false,
   "language": "en",
   "notesLanguage": "change language using ISO 639-1 code",
-  "nickNameBot": "~ᥫ᭡ 𝐎ᴍᴇɢ𝐀 💜",
+  "nickNameBot": "~ᥫ᭡ 𝐓𝐀𝐇𝐀 𝐁𝐎𝐓↱♡💜",
   "prefix": "-",
   "enableTypingIndicator": true,
   "notesTypingIndicator": "true = show 'is typing...' for the humanizer delay before replying | false = reply instantly, no typing shown",
@@ -37,14 +37,14 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "61596190204257",
-    ""
+    "61597215982435",
+    "61590284352509"
   ],
   "reactUnsend": {
     "enable": true,
     "onlyAdmin": true,
     "emojis": [
-      "😡",
+      "👍",
       "😠",
       "❌",
       "🤬"
@@ -71,7 +71,7 @@
     "autoRefreshThreadInfoFirstTime": true,
     "notes": "Recommended using 'mongodb' or 'sqlite'."
   },
-  "timeZone": "Asia/Dhaka",
+  "timeZone": "Asia/Karachi",
   "pastebinApiKey": "pdre70erDVUL39l2PsiyH8tag9nfJFUP",
   "credentials": {
     "gmailAccount": {
