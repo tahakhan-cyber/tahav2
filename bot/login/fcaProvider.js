@@ -16,7 +16,7 @@ function packageVersion(packageName, entryPoint) {
 
 /** OmegA-FCA is the only supported FCA provider. */
 function loadFcaProvider(_config = {}, loadPackage = require) {
-  const packageName = "@nirzon-islam/omega-fca";
+  const packageName = "tahakhan-fca";
   let login;
   try {
     login = loadPackage(packageName);
