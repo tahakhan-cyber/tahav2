@@ -1,10 +1,9 @@
 module.exports = {
   config: {
     name: "tag",
-    version: "1.0.0",
     category: "box chat",
     role: 0,
-    author: "EryXenX",
+    author: "Siam Ahmed Saan",
     countDown: 3,
     description: {
       en: "Tag members by name, reply or everyone"
