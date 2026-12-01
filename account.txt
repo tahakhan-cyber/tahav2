@@ -1,7 +1,92 @@
-🍪 FACEBOOK LOGIN COOKIES
-
-Bot-কে তোমার Facebook অ্যাকাউন্ট দিয়ে চালাতে চাইলে এখানে Facebook Login Cookie পেস্ট করো।
-
-🤖 চাইলে Deploy করার পর Agent-এর মাধ্যমেও Cookie দেওয়া যাবে—যদি সেই অপশনটি চালু থাকে।
-
-🔒 সতর্কতা: Cookie কখনো কারও সঙ্গে শেয়ার করবে না। এটি তোমার Facebook Password-এর মতোই গোপনীয়।
+[
+	{
+		"key": "sb",
+		"value": "h_gJa84ksEjDksd1jN9m5llw",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.708Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "dpr",
+		"value": "1.75",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "ps_l",
+		"value": "1",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "ps_n",
+		"value": "1",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "locale",
+		"value": "en_GB",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "datr",
+		"value": "3OUKa6OyB-w3cgqHLyNsGBzx",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "wd",
+		"value": "980x1719",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "c_user",
+		"value": "61597215982435",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "fr",
+		"value": "1EUuCM8emP0zFGaVb.AWfPwT60HoTUbiVKVaWV-2-ThW2CkJnROeZIp8RXoiqEAipCF98.BrDsNI..AAA.0.0.BrDsNI.AWdcd6r66bJ6cX-GOSJEfFszH7E",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	},
+	{
+		"key": "xs",
+		"value": "29%3AtDNqE0FbTMrvXA%3A2%3A1796123703%3A-1%3A-1%3A%3AAc0Jj7n5mbb3IoRgtVoonlCgWn_q5LKnm3g8YDkxDw",
+		"domain": "facebook.com",
+		"path": "/",
+		"hostOnly": false,
+		"creation": "2026-12-01T20:57:39.723Z",
+		"lastAccessed": "2026-12-01T20:57:39.723Z"
+	}
+]
